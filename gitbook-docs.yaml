@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: BeastArmors
+  structure:
+    - type: space
+      key: beastarmors
+      title: BeastArmors
+      path: beastarmors
+      default: true
+      content:
+        directory: ./docs/gitbook
+        language: en
